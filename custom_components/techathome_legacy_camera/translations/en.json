@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Netwave CGI camera",
+        "description": "Save the webhook ID and enter its local URL in the camera web interface after setup. Private IPv4 only in LAB.",
+        "data": {
+          "name": "Name",
+          "host": "IPv4 address",
+          "port": "HTTP port",
+          "username": "Username",
+          "password": "Password",
+          "webhook_id": "Private webhook ID"
+        }
+      }
+    },
+    "error": {
+      "invalid_host": "Enter a valid private IPv4 address.",
+      "invalid_webhook": "Invalid or duplicate webhook ID.",
+      "cannot_connect": "Could not validate CGI API."
+    },
+    "abort": {
+      "already_configured": "Camera already configured."
+    }
+  }
+}

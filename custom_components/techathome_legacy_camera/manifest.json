@@ -1,0 +1,17 @@
+{
+  "domain": "techathome_legacy_camera",
+  "name": "Tech@Home Legacy Camera",
+  "codeowners": [
+    "@techathome21"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/techathome21/techathome-legacy-camera",
+  "issue_tracker": "https://github.com/techathome21/techathome-legacy-camera/issues",
+  "iot_class": "local_push",
+  "integration_type": "device",
+  "version": "0.1.0",
+  "dependencies": [
+    "webhook"
+  ],
+  "requirements": []
+}
